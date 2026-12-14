@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123b35">
+  <meta name="description" content="SULFLUCOMÉRCIO: guia comercial digital para conectar comerciantes e clientes.">
+  <title>SULFLUCOMÉRCIO | Guia Comercial Digital</title>
+  <style>
+    :root{--green:#123b35;--green2:#1c6658;--lime:#d8efad;--ink:#172521;--muted:#63716c;--paper:#f6f8f5;--white:#fff;--line:#e3eae5}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.5}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
+    header{background:var(--white);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+    .nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{font-weight:900;letter-spacing:-.7px;color:var(--green);font-size:1.12rem}.brand span{color:var(--green2)}
+    .navlinks{display:flex;align-items:center;gap:22px;font-size:.94rem;color:#42534d}
+    .btn{display:inline-flex;justify-content:center;align-items:center;border:0;border-radius:999px;padding:12px 19px;font-weight:750;background:var(--green);color:white;cursor:pointer;font:inherit;font-weight:750}
+    .btn:hover{background:var(--green2)}.btn.light{background:var(--lime);color:var(--green)}.btn.outline{background:white;color:var(--green);border:1px solid #cbd8d0}
+    .hero{background:linear-gradient(125deg,#123b35,#1d6558);color:white;padding:76px 0 68px}
+    .hero-grid{display:grid;grid-template-columns:1.3fr .7fr;align-items:center;gap:35px}
+    .eyebrow{font-size:.78rem;letter-spacing:1.7px;text-transform:uppercase;color:var(--lime);font-weight:800}
+    h1{font-size:clamp(2.35rem,6vw,4.2rem);line-height:1.04;letter-spacing:-2px;margin:13px 0 18px;max-width:720px}
+    .hero p{font-size:1.1rem;color:#e2eee8;max-width:600px;margin:0 0 25px}
+    .hero-card{background:#ffffff13;border:1px solid #ffffff35;border-radius:25px;padding:25px}
+    .hero-card strong{font-size:1.1rem}.hero-card p{font-size:.95rem;margin:8px 0 0}
+    section{padding:58px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 30px}
+    h2{font-size:clamp(1.7rem,4vw,2.35rem);line-height:1.15;letter-spacing:-.8px;margin:0 0 10px;color:var(--green)}
+    .section-head p,.muted{color:var(--muted);margin:0}
+    .searchbox{display:flex;gap:10px;max-width:700px;margin:26px auto 0;background:white;border:1px solid var(--line);padding:8px;border-radius:999px;box-shadow:0 8px 25px #123b350c}
+    .searchbox input{flex:1;min-width:0;border:0;outline:0;padding:8px 14px;font:inherit;background:transparent}
+    .categories{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:28px}
+    .category{background:white;border:1px solid var(--line);border-radius:16px;padding:19px;text-align:center;font-weight:750;color:var(--green)}
+    .category .emoji{display:block;font-size:1.7rem;margin-bottom:6px}
+    .notice{background:#eef4ee;border:1px dashed #b7c9bc;border-radius:18px;padding:25px;text-align:center;margin-top:24px;color:#52645b}
+    .plans{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+    .plan{background:white;border:1px solid var(--line);border-radius:20px;padding:25px}
+    .plan.featured{border:2px solid var(--green2);box-shadow:0 12px 35px #123b3510}
+    .plan h3{margin:0;color:var(--green);font-size:1.2rem}.price{font-size:2rem;font-weight:900;color:var(--green);margin:10px 0}.price small{font-size:.85rem;font-weight:500;color:var(--muted)}
+    .plan p{color:var(--muted);font-size:.94rem;min-height:45px}.plan ul{padding-left:19px;color:#43534c;font-size:.94rem;min-height:82px}
+    .callout{background:var(--lime);border-radius:24px;padding:35px;text-align:center}
+    .callout h2{color:var(--green)}.callout p{color:#40564a;margin:0 auto 20px;max-width:580px}
+    footer{background:#102f2b;color:#d9e7df;padding:30px 0;font-size:.9rem}
+    footer .foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .small{font-size:.8rem;color:#a9beb3}
+    @media(max-width:720px){.navlinks a:not(.btn){display:none}.hero{padding:55px 0}.hero-grid{grid-template-columns:1fr}.hero-card{max-width:460px}.categories{grid-template-columns:repeat(2,1fr)}.plans{grid-template-columns:1fr}.plan p,.plan ul{min-height:0}.searchbox{border-radius:18px}.searchbox .btn{padding:10px 14px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#">SULFLU<span>COMÉRCIO</span></a>
+    <nav class="navlinks" aria-label="Navegação principal">
+      <a href="#categorias">Categorias</a><a href="#planos">Planos</a>
+      <a class="btn" href="#anunciar">Quero anunciar</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Guia comercial digital</div>
+        <h1>O comércio local mais perto de você.</h1>
+        <p>Encontre comerciantes, conheça seus anúncios e fale diretamente com eles pelo WhatsApp. Simples, rápido e perto de você.</p>
+        <a class="btn light" href="#categorias">Explorar categorias</a>
+      </div>
+      <div class="hero-card">
+        <strong>Uma vitrine para o comércio local</strong>
+        <p>A SULFLUCOMÉRCIO conecta quem oferece produtos e serviços a quem está procurando. O contato é direto entre cliente e comerciante.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="categorias">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Encontre o que procura</h2>
+        <p>Explore as categorias e descubra oportunidades no comércio da sua região.</p>
+      </div>
+      <div class="searchbox">
+        <input id="search" type="search" placeholder="O que você está procurando?" aria-label="Buscar categoria">
+        <button class="btn" id="searchBtn" type="button">Buscar</button>
+      </div>
+      <div class="categories" id="categoryGrid">
+        <a class="category" data-name="alimentação restaurantes lanchonetes" href="#anunciar"><span class="emoji">🍽️</span>Alimentação</a>
+        <a class="category" data-name="moda roupas acessórios" href="#anunciar"><span class="emoji">👕</span>Moda e acessórios</a>
+        <a class="category" data-name="casa construção decoração" href="#anunciar"><span class="emoji">🏠</span>Casa e construção</a>
+        <a class="category" data-name="beleza estética cuidados" href="#anunciar"><span class="emoji">💇</span>Beleza e estética</a>
+        <a class="category" data-name="automóveis veículos oficina" href="#anunciar"><span class="emoji">🚗</span>Automóveis</a>
+        <a class="category" data-name="serviços profissionais" href="#anunciar"><span class="emoji">🧰</span>Serviços</a>
+        <a class="category" data-name="eletrônicos tecnologia celulares" href="#anunciar"><span class="emoji">📱</span>Eletrônicos</a>
+        <a class="category" data-name="pets animais veterinário" href="#anunciar"><span class="emoji">🐾</span>Pets</a>
+      </div>
+      <div class="notice" id="empty" hidden>Nenhuma categoria encontrada. Tente outra palavra.</div>
+      <p class="small" style="text-align:center;margin-top:18px">Os anúncios dos comerciantes serão adicionados quando a área de cadastro estiver pronta.</p>
+    </div>
+  </section>
+
+  <section id="planos" style="background:#edf3ee">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Planos para comerciantes</h2>
+        <p>Comece a divulgar seu negócio e escolha o plano que combina com você.</p>
+      </div>
+      <div class="plans">
+        <article class="plan">
+          <h3>Gratuito</h3><div class="price">R$ 0 <small>/ sempre</small></div>
+          <p>Para começar a aparecer no guia comercial.</p>
+          <ul><li>Presença na plataforma</li><li>Contato direto pelo WhatsApp</li></ul>
+          <a class="btn outline" href="#anunciar">Tenho interesse</a>
+        </article>
+        <article class="plan featured">
+          <h3>Básico</h3><div class="price">R$ 29,90 <small>/ mês</small></div>
+          <p>Mais recursos para divulgar seu negócio.</p>
+          <ul><li>Divulgação de anúncios</li><li>Contato direto pelo WhatsApp</li></ul>
+          <a class="btn" href="#anunciar">Tenho interesse</a>
+        </article>
+        <article class="plan">
+          <h3>Premium</h3><div class="price">R$ 44,90 <small>/ mês</small></div>
+          <p>Uma opção para quem deseja mais destaque.</p>
+          <ul><li>Divulgação com destaque</li><li>Contato direto pelo WhatsApp</li></ul>
+          <a class="btn outline" href="#anunciar">Tenho interesse</a>
+        </article>
+      </div>
+      <p class="small" style="text-align:center;color:#63716c;margin-top:18px">Condição de lançamento: 30 dias gratuitos de teste para comerciantes. Os recursos de cada plano ainda serão configurados.</p>
+    </div>
+  </section>
+
+  <section id="anunciar">
+    <div class="wrap">
+      <div class="callout">
+        <h2>Você tem um negócio?</h2>
+        <p>Em breve, você poderá cadastrar sua empresa e publicar seus anúncios na SULFLUCOMÉRCIO. O contato com os clientes será feito diretamente pelo WhatsApp.</p>
+        <a class="btn" href="javascript:void(0)" id="shareBtn">Compartilhar a SULFLUCOMÉRCIO</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div><strong>SULFLUCOMÉRCIO</strong><div class="small">Guia comercial digital para conectar comerciantes e clientes.</div></div>
+    <div>© <span id="year"></span> SULFLUCOMÉRCIO</div>
+  </div>
+</footer>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  const search = document.getElementById('search');
+  const cards = [...document.querySelectorAll('.category')];
+  const empty = document.getElementById('empty');
+  function filterCategories(){
+    const term = search.value.trim().toLocaleLowerCase('pt-BR');
+    let shown = 0;
+    cards.forEach(card => {
+      const match = card.dataset.name.toLocaleLowerCase('pt-BR').includes(term) || card.textContent.toLocaleLowerCase('pt-BR').includes(term);
+      card.hidden = !match;
+      if(match) shown++;
+    });
+    empty.hidden = shown !== 0;
+  }
+  document.getElementById('searchBtn').addEventListener('click', filterCategories);
+  search.addEventListener('input', filterCategories);
+  document.getElementById('shareBtn').addEventListener('click', async () => {
+    const shareData = {title:'SULFLUCOMÉRCIO', text:'Conheça a SULFLUCOMÉRCIO, o guia comercial digital para conectar comerciantes e clientes.', url:location.href};
+    try {
+      if(navigator.share) await navigator.share(shareData);
+      else if(navigator.clipboard){await navigator.clipboard.writeText(location.href); alert('Link copiado! Agora você pode compartilhar com seus amigos.');}
+      else alert('Copie o endereço deste site na barra do navegador para compartilhar.');
+    } catch(e) {}
+  });
+</script>
+</body>
+</html>
